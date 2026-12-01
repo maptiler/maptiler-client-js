@@ -1,5 +1,9 @@
 # MapTiler Client Changelog
 
+## 3.4.0
+### New Features
+- Adds `timezone` to available types in Geocoding API
+
 ## 3.3.0
 ### New Features
 - Static maps created without a `style` now use Streets v4 (`MapStyle.STREETS`).
