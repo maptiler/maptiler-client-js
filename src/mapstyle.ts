@@ -403,7 +403,8 @@ const MAP_STYLE_CONFIG = [
         description: "",
         imageURL: "",
         deprecated: true,
-        deprecationMessage: "AI is deprecated and not intended for production use",
+        deprecationMessage:
+          "AI is deprecated and not intended for production use",
       },
     ],
   },
