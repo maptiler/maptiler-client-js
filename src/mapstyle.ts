@@ -5,7 +5,7 @@ import { config } from "./config";
  * @param style
  * @returns
  */
-export function expandMapStyle(style): string {
+export function expandMapStyle(style: string): string {
   // testing if the style provided is of form "maptiler://some-style"
   const maptilerDomainRegex = /^maptiler:\/\/(.*)/;
   let match;
@@ -402,6 +402,9 @@ const MAP_STYLE_CONFIG = [
         variantType: "AI",
         description: "",
         imageURL: "",
+        deprecated: true,
+        deprecationMessage:
+          "AI is deprecated and not intended for production use",
       },
     ],
   },

@@ -1,5 +1,11 @@
 # MapTiler Client Changelog
 
+## 3.4.1
+### Others
+- Deprecates the `AI` map style variant
+- `expandMapStyle` now types its `style` parameter as `string` (was implicit `any`)
+- `npm install` no longer runs format, lint and tests; these now run before publish via `prepublishOnly`
+
 ## 3.4.0
 ### New Features
 - Adds `timezone` to available types in Geocoding API
